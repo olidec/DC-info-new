@@ -238,6 +238,8 @@ $ "size in bits" = "width" times "height" times "bits per pixel" $
 
 Divide by 8 to get the size in bytes.
 
+#pagebreak()
+
 *Example:* a Full HD image (1920 × 1080) with 24-bit color
 
 #steps(
@@ -340,6 +342,7 @@ away* light.
 Printers use three basic inks: *cyan*, *magenta*, and *yellow* (CMY).
 Each one absorbs exactly one of the three light colors:
 
+#pagebreak()
 #align(center,
   stdtable(
     (auto, auto, auto, auto),
